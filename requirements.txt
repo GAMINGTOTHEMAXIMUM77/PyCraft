@@ -1,0 +1,5 @@
+numpy>=1.24
+wgpu>=0.18
+glfw>=2.6
+rendercanvas>=0.2
+opensimplex>=0.4
